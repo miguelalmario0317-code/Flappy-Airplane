@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Airplane</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Flappy Airplane</h1>
+
+    <!-- Contenedor del juego -->
+    <div id="game-container">
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+    </div>
+
+    <!-- Pantalla de inicio -->
+    <div id="start-screen">
+        <p>Presiona ESPACIO para empezar</p>
+    </div>
+
+    <!-- Pantalla de Game Over -->
+    <div id="game-over" style="display: none;">
+        <h2>Game Over</h2>
+        <p id="score-text">Puntuación: 0</p>
+        <button onclick="restartGame()">Reiniciar</button>
+    </div>
+
+    <!-- Script del juego -->
+    <script src="Java.js"></script>
+
+</body>
+</html>
